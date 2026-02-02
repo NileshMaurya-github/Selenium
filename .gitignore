@@ -1,0 +1,23 @@
+# Build output
+target/
+
+# IDE files (keep .idea for project settings)
+*.iws
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Test output (regenerated)
+test-output/Screenshots/*.png
+
+# Excel files (regenerated)
+testdata/OutputResults.xlsx
+
+# Temp files
+*.tmp
+*.temp
