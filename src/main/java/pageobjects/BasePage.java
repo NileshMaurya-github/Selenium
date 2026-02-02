@@ -16,7 +16,7 @@ public abstract class BasePage {
 
     protected WebDriver driver;
     protected WebDriverWait wait;
-    private static final int DEFAULT_WAIT = 15;
+    private static final int DEFAULT_WAIT = 10;
 
     public BasePage(WebDriver driver) {
         this.driver = driver;
